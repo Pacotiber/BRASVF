@@ -3,7 +3,8 @@
 A 4-axis robot arm with a parallel gripper, designed in SolidWorks, 3D printed, driven by hobby servos (4 × MG995 + 1 × SG90) through an ESP32 and a PCA9685 PWM driver. A Python desktop application computes the kinematics, maps every reachable position, lets you drive the arm with the mouse and calibrates each servo.
 
 <p align="center">
-  <img src="docs/images/arm_cad.png" alt="SolidWorks assembly of the arm" height="420">
+  <img src="docs/images/arm_cad.png" alt="SolidWorks assembly of the arm with the new base" height="420">
+  <img src="docs/images/arm_photo.jpg" alt="The printed arm" height="420">
   <img src="docs/images/map.png" alt="Map of reachable positions in the control application" height="420">
 </p>
 
@@ -147,7 +148,7 @@ The first MATLAB model of the arm is in `04_Teleoperation/kinematics_matlab`.
 ## Repository layout
 
 ```
-00_Assembly/           full SolidWorks assemblies (arm V2 with the new gripper, arm V1 with the old gripper)
+00_Assembly/           full SolidWorks assemblies (arm V2 with the new base, arm V2 with the new gripper, arm V1 with the old gripper)
 01_Arm/                arm parts: CAD (SolidWorks), STL, Gcode (sliced 3MF)
 02_Old_gripper/        first gear gripper (CAD), replaced by 05_Gripper
 03_Purchased_parts/    models of the bought parts: servos, horns, screws, bearing
@@ -158,7 +159,7 @@ The first MATLAB model of the arm is in `04_Teleoperation/kinematics_matlab`.
 docs/images/           pictures used in this README
 ```
 
-The main assembly `00_Assembly/Arm_V2_new_gripper.SLDASM` still uses base V1; the new base is the sub-assembly `01_Arm/CAD/Base_V2_assembly.SLDASM` (parts `MG995_base_servo_mount_V2`, `Base_horn_ring_V2`, `Base_horn_cover_V2`).
+The main assembly is `00_Assembly/Arm_V2_new_base.SLDASM`: the new gripper on the new base (parts `MG995_base_servo_mount_V2`, `U_bracket -base`, `GrabCAD_MG995_metal_horn_Cover_base`), as in the CAD picture at the top. `00_Assembly/Arm_V2_new_gripper.SLDASM` is the previous version, still on base V1.
 
 ## Serial protocol
 
